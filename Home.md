@@ -1,5 +1,5 @@
-Welcome to the skn-progression wiki!
-idk how this works but I think I'll just put the gist of stuff here
+Welcome to my sucky wiki
+while it's being made, you should check out my [milanote](https://app.milanote.com/1RGv7u1nIXK17j/skns-incredible-non-self-rightious-best-minecraft-progression?p=hTxWWd3Yyva) for any stuff. You can also leave comments on specific elements
 
 # Significant Changes
 from vanilla I mean
@@ -23,7 +23,6 @@ from vanilla I mean
 * any tool with diamond-tipped can essentially mine at all tiers of progression
 * useful on a gold pickaxe for obsidian
 * useful on an obsidian pickaxe for long-term mining
-"I plan on getting rid of diamond tools and armor tbh"
+"I plan on getting rid of diamond tools and armor tbh, didn't plan on them being there anymore"
 
 idk this wiki kinda sucks
-while it's being made, you should check out my [milanote](https://app.milanote.com/1RGv7u1nIXK17j/skns-incredible-non-self-rightious-best-minecraft-progression?p=hTxWWd3Yyva) for any stuff. You can also leave comments on specific stuff!
