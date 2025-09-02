@@ -2,7 +2,7 @@
 
 Welcome to my sucky wiki
 
-while it's being made, you should check out my [milanote](https://app.milanote.com/1RGv7u1nIXK17j/skns-incredible-non-self-rightious-best-minecraft-progression?p=hTxWWd3Yyva) for any stuff. You can also leave comments on specific elements
+while it's being made, you should check out my [milanote](https://app.milanote.com/1RGv7u1nIXK17j/skns-incredible-non-self-rightious-best-minecraft-progression?p=hTxWWd3Yyva) for any stuff. You can also leave comments on specific elements there, so that's pretty cool
 
 ---
 # Significant Changes
