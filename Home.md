@@ -1,28 +1,63 @@
+---
+
 Welcome to my sucky wiki
+
 while it's being made, you should check out my [milanote](https://app.milanote.com/1RGv7u1nIXK17j/skns-incredible-non-self-rightious-best-minecraft-progression?p=hTxWWd3Yyva) for any stuff. You can also leave comments on specific elements
 
+---
 # Significant Changes
 from vanilla I mean
+
 ## Tool Tiers
+
 ### Wood Tier
 * mines stone and stuff
 * lower durability
-### Stone Tier
+
+### Stone Tier (Stone & Obsidian)
 * Mines wood tier + copper
-* includes obsidian tools, slightly better than stone tools and EXCEPTIONAL durability, still mines at the same tier
-* same durability
-### Soft Metal Tier (Copper)
+
+### Lower Metal Tier (Copper)
 * Mines stone tier + Iron and Gold (hard metal) ores **+ Deepslate and its ores**
 * same durability as vanilla Iron
-### Hard Metal Tier (Iron)
-* Mines soft metal tier + Diamond and Emerald ores
-* Golden tools are also on this tier of mining
-* Iron tools have 750 durability
-* Gold actually has more durability than wood
-### Gem Tier (Diamond-tipped, unimplemented)
-* any tool with diamond-tipped can essentially mine at all tiers of progression
-* useful on a gold pickaxe for obsidian
-* useful on an obsidian pickaxe for long-term mining
-"I plan on getting rid of diamond tools and armor tbh, didn't plan on them being there anymore"
 
-idk this wiki kinda sucks
+### Upper Metal Tier (Iron & Gold)
+* Mines lower metal tier + Diamond and Emerald ores
+* Golden tools are also on this tier of mining
+* Iron tools also have 750 durability now
+
+### Tipped Tier (Diamond-tipped)
+* tip any pickaxe with a diamond at an anvil, and it can essentially mine everything a diamond pickaxe could've mined!
+* **DO *NOT*** use diamond tools themselves, they are NERFED TO THE GROUND \
+seriously they're worse than wood, the only reason they're in the game is for mod compatibility (recipes and shi)
+* useful on an obsidian pickaxe for long-term mining
+* useful on a golden pickaxe for obsidian mining
+* useful on iron bc it's objectively the best all-rounder
+---
+## Enhancing Tools
+
+to add my own little mechanic, and to encourage more diverse enchantments, I've worked to replace minecraft's most boring enchantments with these enhancements. I don't think Sharpness and Protection are good enchantments, as they very easily overshadow alternative enchantments, so I hope this will encourage more personal enchantment preferences.
+
+You need an anvil to apply these to your tools, which, helps gathering iron still be a part of progression.
+
+### Tipped
+* applies to a pickaxe with a diamond
+* allows any pickaxe to mine any block a diamond pickaxe would, in the base game.
+* provides a 20% mining speed buff (NOT FUNCTIONAL)
+
+### Sharpened
+* applies to any sharp weapon with netherquartz
+* adds 1 attack to your weapon (probably gonna change)
+* substitutes sharpness
+
+...maybe I'll rename this to Edged... maybe... probably not actually
+
+### Soulbound
+* applies to any item?
+* on death, keeps item in your inventory (NOT FUNCTIONAL)
+
+### Protected
+* applies to armor
+* ~~...I need a new thing to modify to do anything to armor, so far it's just been attributes, but armor is bugged or smt when it comes to adding a new modifier~~
+---
+idk this wiki kinda sucks, the milanote is easier to digest PLEASE check that out
