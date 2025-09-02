@@ -23,7 +23,7 @@ from vanilla I mean
 
 ### Upper Metal Tier (Iron & Gold)
 * Mines lower metal tier + Diamond and Emerald ores
-* Golden tools are also on this tier of mining
+* Golden tools are also on this tier of mining, but are technically easier to get bc they're craftable
 * Iron tools also have 750 durability now
 
 ### Tipped Tier (Diamond-tipped)
@@ -41,7 +41,7 @@ to add my own little mechanic, and to encourage more diverse enchantments, I've 
 You need an anvil to apply these to your tools, which, helps gathering iron still be a part of progression.
 
 ### Tipped
-* applies to a pickaxe with a diamond
+* applies to any tool with a diamond
 * allows any pickaxe to mine any block a diamond pickaxe would, in the base game.
 * provides a 20% mining speed buff (NOT FUNCTIONAL)
 
@@ -53,11 +53,26 @@ You need an anvil to apply these to your tools, which, helps gathering iron stil
 ...maybe I'll rename this to Edged... maybe... probably not actually
 
 ### Soulbound
-* applies to any item?
+* applies to any item? with an echo shard
 * on death, keeps item in your inventory (NOT FUNCTIONAL)
 
 ### Protected
 * applies to armor
-* ~~...I need a new thing to modify to do anything to armor, so far it's just been attributes, but armor is bugged or smt when it comes to adding a new modifier~~
+* ~~...I need a new thing to modify to do anything to armor, so far it's just been attributes, but armor is bugged when it comes to adding a new modifier, also it's kinda pointless~~
+---
+## Other Stuff
+
+### Netherite is Unbreakable
+I want endgame materials like Netherite to nullify specific mechanics like this. I want it to feel like conquering that specific part of the game
+^ also I wanna add a couple endgame upgrades that do this
+^^ also also you upgrade Golden tools to Netherite now, SCREW diamond tools
+
+### Metal Drops Rework
+Metal ores now all drop multiple raw metals, picture copper but for all metals. I figured this would make metal ores cooler
+Now, smelting raw ores gives you a nugget.
+^ it takes 4 nuggets to make an ingot, and vice versa
+^ also there's a built-in resource pack to turn nuggets into scrap, with a custom lang & textures
+^^ btw netherite now takes 6 pieces of scrap, and vice versa, bc putting gold in something you upgrade gold with is kinda odd
+
 ---
 idk this wiki kinda sucks, the milanote is easier to digest PLEASE check that out
