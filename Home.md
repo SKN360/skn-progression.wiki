@@ -63,15 +63,15 @@ You need an anvil to apply these to your tools, which, helps gathering iron stil
 ## Other Stuff
 
 ### Netherite is Unbreakable
-I want endgame materials like Netherite to nullify specific mechanics like this. I want it to feel like conquering that specific part of the game
-^ also I wanna add a couple endgame upgrades that do this
-^^ also also you upgrade Golden tools to Netherite now, SCREW diamond tools
+I want endgame materials like Netherite to nullify specific mechanics like this. I want it to feel like conquering that specific part of the game \
+^ also I wanna add a couple endgame upgrades that do this \
+^^ also also you upgrade Golden tools to Netherite now, SCREW diamond tools 
 
 ### Metal Drops Rework
-Metal ores now all drop multiple raw metals, picture copper but for all metals. I figured this would make metal ores cooler
-Now, smelting raw ores gives you a nugget.
-^ it takes 4 nuggets to make an ingot, and vice versa
-^ also there's a built-in resource pack to turn nuggets into scrap, with a custom lang & textures
+Metal ores now all drop multiple raw metals, picture copper but for all metals. I figured this would make metal ores cooler 
+Now, smelting raw ores gives you a nugget. \
+^ it takes 4 nuggets to make an ingot, and vice versa \
+^ also there's a built-in resource pack to turn nuggets into scrap, with a custom lang & textures \
 ^^ btw netherite now takes 6 pieces of scrap, and vice versa, bc putting gold in something you upgrade gold with is kinda odd
 
 ---
